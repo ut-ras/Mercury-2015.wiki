@@ -6,9 +6,6 @@ This page is dedicated to the preservation and maintenance of the robot **Nessie
 ## Competition and Team Overview
 The [Mercury Remote Robot Challenge](https://mercury.okstate.edu/) is a robotics competition hosted every year by the [Oklahoma State University](http://go.okstate.edu/). The competition focuses on themes of remote control, autonomous motion, and wireless connectivity. RAS has participated in the Mercury Remote Robot Challenge in 2014 and 2015.
 
-### Challenge Overview
-There are several mechanical challenges that teams who compete in the Mercury robotics challenge must overcome. Teams must be able to remotely operate their robot to avoid obstacles and complete a timed course. Though the themes present in the Mercury Remote Robot Challenge constant, the implementation of such varies from year to year. In 2015, teams were charged with picking up a golf ball and transporting the ball to a deposit location further into the course.
-
 ### Team Members
 The success of Nessie at the 2015 Mercury robotics challenge was the result of the hard work of many members in the Robotics and Automation Society. Members with notable leadership positions and contributions are listed below.
 
@@ -19,13 +16,14 @@ The success of Nessie at the 2015 Mercury robotics challenge was the result of t
 * **Mechanical Lead:** Judson Daniels
 * **Programming Lead:** Zach Dewey
 
-
 ### Competition Results
+On the day of competition, the 2015 Mercury team noticed a bug in the wireless portion of the code. Unable to make the correct changes in time, the robot **Nessie** did not move when brought to the starting platform.
 
+However, IEEE RAS was awarded with the **Best Video Presentation** for their robot, due largely in part to the efforts of **Selma Wanna** and **Luke Chou**. A link to the video can be seen [here](https://www.youtube.com/watch?v=QIHHMD3rOR0). 
 
-
-* Design
-* Materials
-* Code
-* Competition Notes
-* Lessons Learned
+## Design
+### Chassis
+### Arm
+## Materials
+## Code
+## Lessons Learned
