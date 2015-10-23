@@ -22,7 +22,14 @@ On the day of competition, the 2015 Mercury team noticed a bug in the wireless p
 However, IEEE RAS was awarded with the **Best Video Presentation** for their robot, due largely in part to the efforts of **Selma Wanna** and **Luke Chou**. A link to the video can be seen [here](https://www.youtube.com/watch?v=QIHHMD3rOR0). 
 
 ## Design
+
+### Communication
+
+
 ### Chassis
+**Nessie** is the first robot made for a IEEE Robotics and Automation sanctioned competition that utilized laser-cut acrylic sheets from the University of Texas at Austin Maker Studio. The base of the robot is unique in that, instead of translucent acrylic, **Nessie** uses a black body with the text "IEEE RAS - Mercury 2015" embossed in gold letters. 
+
+**Nessie**'s large *60mm* wheels were chosen specifically to overcome obstacles and the incline portion of the Mercury competition. The Dagu Thumper wheels (now discontinued) were ordered from [Sparkfun](https://www.sparkfun.com/products/retired/10555). 
 ### Arm
 ## Materials
 ## Code
