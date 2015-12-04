@@ -1,3 +1,11 @@
-# Wireless Video Communication
+## Wireless Video Communication
 The communication loop employed on Nessie uses an LCD monitor, RF transceiver and receiver.
-## Special Instructions Regarding Video Communication
+### Special Instructions Regarding Video Communication
+The 7" TFT LCD Color Monitor uses 24V DC Input. The three color wires exiting the monitor used to be used as such:
+Red: +12V
+Black: -12V
+Green: Activation signal for back up cameras (unused).
+
+
+
+
