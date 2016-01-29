@@ -6,8 +6,7 @@ The 7" TFT LCD Color Monitor uses 24V DC Input. The three color wires exiting th
 * Black: -12V
 * Green: Activation signal for back up cameras (unused).
 
-
-
+Everything else 12V
 
 
 
